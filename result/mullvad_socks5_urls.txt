@@ -27,10 +27,6 @@ socks5://au-syd-wg-socks5-101.relays.mullvad.net:1080/#Australia%20Sydney%20101
 socks5://au-syd-wg-socks5-102.relays.mullvad.net:1080/#Australia%20Sydney%20102
 socks5://au-syd-wg-socks5-103.relays.mullvad.net:1080/#Australia%20Sydney%20103
 socks5://au-syd-wg-socks5-104.relays.mullvad.net:1080/#Australia%20Sydney%20104
-socks5://au-syd-wg-socks5-301.relays.mullvad.net:1080/#Australia%20Sydney%20301
-socks5://au-syd-wg-socks5-302.relays.mullvad.net:1080/#Australia%20Sydney%20302
-socks5://au-syd-wg-socks5-303.relays.mullvad.net:1080/#Australia%20Sydney%20303
-socks5://au-syd-wg-socks5-304.relays.mullvad.net:1080/#Australia%20Sydney%20304
 socks5://be-bru-wg-socks5-101.relays.mullvad.net:1080/#Belgium%20Brussels%20101
 socks5://be-bru-wg-socks5-102.relays.mullvad.net:1080/#Belgium%20Brussels%20102
 socks5://be-bru-wg-socks5-103.relays.mullvad.net:1080/#Belgium%20Brussels%20103
@@ -41,8 +37,6 @@ socks5://br-for-wg-socks5-001.relays.mullvad.net:1080/#Brazil%20Fortaleza%20001
 socks5://br-for-wg-socks5-002.relays.mullvad.net:1080/#Brazil%20Fortaleza%20002
 socks5://br-sao-wg-socks5-201.relays.mullvad.net:1080/#Brazil%20Sao%20Paulo%20201
 socks5://br-sao-wg-socks5-202.relays.mullvad.net:1080/#Brazil%20Sao%20Paulo%20202
-socks5://br-sao-wg-socks5-301.relays.mullvad.net:1080/#Brazil%20Sao%20Paulo%20301
-socks5://br-sao-wg-socks5-302.relays.mullvad.net:1080/#Brazil%20Sao%20Paulo%20302
 socks5://ca-mtr-wg-socks5-001.relays.mullvad.net:1080/#Canada%20Montreal%20001
 socks5://ca-mtr-wg-socks5-002.relays.mullvad.net:1080/#Canada%20Montreal%20002
 socks5://ca-mtr-wg-socks5-003.relays.mullvad.net:1080/#Canada%20Montreal%20003
@@ -90,8 +84,6 @@ socks5://cl-scl-wg-socks5-001.relays.mullvad.net:1080/#Chile%20Santiago%20001
 socks5://cl-scl-wg-socks5-002.relays.mullvad.net:1080/#Chile%20Santiago%20002
 socks5://co-bog-wg-socks5-001.relays.mullvad.net:1080/#Colombia%20Bogota%20001
 socks5://co-bog-wg-socks5-002.relays.mullvad.net:1080/#Colombia%20Bogota%20002
-socks5://cy-nic-wg-socks5-001.relays.mullvad.net:1080/#Cyprus%20Nicosia%20001
-socks5://cy-nic-wg-socks5-002.relays.mullvad.net:1080/#Cyprus%20Nicosia%20002
 socks5://cz-prg-wg-socks5-101.relays.mullvad.net:1080/#Czech%20Republic%20Prague%20101
 socks5://cz-prg-wg-socks5-103.relays.mullvad.net:1080/#Czech%20Republic%20Prague%20103
 socks5://cz-prg-wg-socks5-201.relays.mullvad.net:1080/#Czech%20Republic%20Prague%20201
@@ -110,7 +102,6 @@ socks5://de-fra-wg-socks5-001.relays.mullvad.net:1080/#Germany%20Frankfurt%20001
 socks5://de-fra-wg-socks5-002.relays.mullvad.net:1080/#Germany%20Frankfurt%20002
 socks5://de-fra-wg-socks5-003.relays.mullvad.net:1080/#Germany%20Frankfurt%20003
 socks5://de-fra-wg-socks5-004.relays.mullvad.net:1080/#Germany%20Frankfurt%20004
-socks5://de-fra-wg-socks5-005.relays.mullvad.net:1080/#Germany%20Frankfurt%20005
 socks5://de-fra-wg-socks5-101.relays.mullvad.net:1080/#Germany%20Frankfurt%20101
 socks5://de-fra-wg-socks5-103.relays.mullvad.net:1080/#Germany%20Frankfurt%20103
 socks5://de-fra-wg-socks5-104.relays.mullvad.net:1080/#Germany%20Frankfurt%20104
@@ -128,8 +119,6 @@ socks5://dk-cph-wg-socks5-402.relays.mullvad.net:1080/#Denmark%20Copenhagen%2040
 socks5://ee-tll-wg-socks5-101.relays.mullvad.net:1080/#Estonia%20Tallinn%20101
 socks5://ee-tll-wg-socks5-102.relays.mullvad.net:1080/#Estonia%20Tallinn%20102
 socks5://ee-tll-wg-socks5-103.relays.mullvad.net:1080/#Estonia%20Tallinn%20103
-socks5://es-bcn-wg-socks5-001.relays.mullvad.net:1080/#Spain%20Barcelona%20001
-socks5://es-bcn-wg-socks5-002.relays.mullvad.net:1080/#Spain%20Barcelona%20002
 socks5://es-bcn-wg-socks5-101.relays.mullvad.net:1080/#Spain%20Barcelona%20101
 socks5://es-bcn-wg-socks5-102.relays.mullvad.net:1080/#Spain%20Barcelona%20102
 socks5://es-bcn-wg-socks5-103.relays.mullvad.net:1080/#Spain%20Barcelona%20103
@@ -138,8 +127,6 @@ socks5://es-mad-wg-socks5-102.relays.mullvad.net:1080/#Spain%20Madrid%20102
 socks5://es-mad-wg-socks5-203.relays.mullvad.net:1080/#Spain%20Madrid%20203
 socks5://es-mad-wg-socks5-204.relays.mullvad.net:1080/#Spain%20Madrid%20204
 socks5://es-mad-wg-socks5-205.relays.mullvad.net:1080/#Spain%20Madrid%20205
-socks5://es-vlc-wg-socks5-001.relays.mullvad.net:1080/#Spain%20Valencia%20001
-socks5://es-vlc-wg-socks5-002.relays.mullvad.net:1080/#Spain%20Valencia%20002
 socks5://fi-hel-wg-socks5-001.relays.mullvad.net:1080/#Finland%20Helsinki%20001
 socks5://fi-hel-wg-socks5-002.relays.mullvad.net:1080/#Finland%20Helsinki%20002
 socks5://fi-hel-wg-socks5-003.relays.mullvad.net:1080/#Finland%20Helsinki%20003
@@ -150,8 +137,6 @@ socks5://fi-hel-wg-socks5-104.relays.mullvad.net:1080/#Finland%20Helsinki%20104
 socks5://fi-hel-wg-socks5-201.relays.mullvad.net:1080/#Finland%20Helsinki%20201
 socks5://fi-hel-wg-socks5-202.relays.mullvad.net:1080/#Finland%20Helsinki%20202
 socks5://fi-hel-wg-socks5-203.relays.mullvad.net:1080/#Finland%20Helsinki%20203
-socks5://fr-bod-wg-socks5-001.relays.mullvad.net:1080/#France%20Bordeaux%20001
-socks5://fr-bod-wg-socks5-002.relays.mullvad.net:1080/#France%20Bordeaux%20002
 socks5://fr-mrs-wg-socks5-001.relays.mullvad.net:1080/#France%20Marseille%20001
 socks5://fr-mrs-wg-socks5-002.relays.mullvad.net:1080/#France%20Marseille%20002
 socks5://fr-par-wg-socks5-001.relays.mullvad.net:1080/#France%20Paris%20001
@@ -163,8 +148,6 @@ socks5://fr-par-wg-socks5-102.relays.mullvad.net:1080/#France%20Paris%20102
 socks5://fr-par-wg-socks5-103.relays.mullvad.net:1080/#France%20Paris%20103
 socks5://fr-par-wg-socks5-301.relays.mullvad.net:1080/#France%20Paris%20301
 socks5://fr-par-wg-socks5-302.relays.mullvad.net:1080/#France%20Paris%20302
-socks5://gb-glw-wg-socks5-001.relays.mullvad.net:1080/#UK%20Glasgow%20001
-socks5://gb-glw-wg-socks5-002.relays.mullvad.net:1080/#UK%20Glasgow%20002
 socks5://gb-lon-wg-socks5-001.relays.mullvad.net:1080/#UK%20London%20001
 socks5://gb-lon-wg-socks5-002.relays.mullvad.net:1080/#UK%20London%20002
 socks5://gb-lon-wg-socks5-003.relays.mullvad.net:1080/#UK%20London%20003
@@ -237,7 +220,6 @@ socks5://nl-ams-wg-socks5-203.relays.mullvad.net:1080/#Netherlands%20Amsterdam%2
 socks5://nl-ams-wg-socks5-301.relays.mullvad.net:1080/#Netherlands%20Amsterdam%20301
 socks5://nl-ams-wg-socks5-302.relays.mullvad.net:1080/#Netherlands%20Amsterdam%20302
 socks5://nl-ams-wg-socks5-303.relays.mullvad.net:1080/#Netherlands%20Amsterdam%20303
-socks5://nl-ams-wg-socks5-402.relays.mullvad.net:1080/#Netherlands%20Amsterdam%20402
 socks5://no-osl-wg-socks5-001.relays.mullvad.net:1080/#Norway%20Oslo%20001
 socks5://no-osl-wg-socks5-002.relays.mullvad.net:1080/#Norway%20Oslo%20002
 socks5://no-osl-wg-socks5-003.relays.mullvad.net:1080/#Norway%20Oslo%20003
@@ -262,7 +244,6 @@ socks5://pl-waw-wg-socks5-201.relays.mullvad.net:1080/#Poland%20Warsaw%20201
 socks5://pl-waw-wg-socks5-202.relays.mullvad.net:1080/#Poland%20Warsaw%20202
 socks5://pt-lis-wg-socks5-201.relays.mullvad.net:1080/#Portugal%20Lisbon%20201
 socks5://pt-lis-wg-socks5-202.relays.mullvad.net:1080/#Portugal%20Lisbon%20202
-socks5://pt-lis-wg-socks5-301.relays.mullvad.net:1080/#Portugal%20Lisbon%20301
 socks5://ro-buh-wg-socks5-011.relays.mullvad.net:1080/#Romania%20Bucharest%20011
 socks5://ro-buh-wg-socks5-012.relays.mullvad.net:1080/#Romania%20Bucharest%20012
 socks5://ro-buh-wg-socks5-013.relays.mullvad.net:1080/#Romania%20Bucharest%20013
@@ -307,8 +288,6 @@ socks5://sg-sin-wg-socks5-003.relays.mullvad.net:1080/#Singapore%20Singapore%200
 socks5://sg-sin-wg-socks5-101.relays.mullvad.net:1080/#Singapore%20Singapore%20101
 socks5://sg-sin-wg-socks5-102.relays.mullvad.net:1080/#Singapore%20Singapore%20102
 socks5://sg-sin-wg-socks5-103.relays.mullvad.net:1080/#Singapore%20Singapore%20103
-socks5://si-lju-wg-socks5-001.relays.mullvad.net:1080/#Slovenia%20Ljubljana%20001
-socks5://si-lju-wg-socks5-002.relays.mullvad.net:1080/#Slovenia%20Ljubljana%20002
 socks5://sk-bts-wg-socks5-001.relays.mullvad.net:1080/#Slovakia%20Bratislava%20001
 socks5://sk-bts-wg-socks5-002.relays.mullvad.net:1080/#Slovakia%20Bratislava%20002
 socks5://th-bkk-wg-socks5-001.relays.mullvad.net:1080/#Thailand%20Bangkok%20001
@@ -327,7 +306,6 @@ socks5://us-atl-wg-socks5-405.relays.mullvad.net:1080/#USA%20Atlanta%2C%20GA%204
 socks5://us-atl-wg-socks5-406.relays.mullvad.net:1080/#USA%20Atlanta%2C%20GA%20406
 socks5://us-atl-wg-socks5-407.relays.mullvad.net:1080/#USA%20Atlanta%2C%20GA%20407
 socks5://us-atl-wg-socks5-408.relays.mullvad.net:1080/#USA%20Atlanta%2C%20GA%20408
-socks5://us-bos-wg-socks5-001.relays.mullvad.net:1080/#USA%20Boston%2C%20MA%20001
 socks5://us-bos-wg-socks5-101.relays.mullvad.net:1080/#USA%20Boston%2C%20MA%20101
 socks5://us-bos-wg-socks5-102.relays.mullvad.net:1080/#USA%20Boston%2C%20MA%20102
 socks5://us-chi-wg-socks5-101.relays.mullvad.net:1080/#USA%20Chicago%2C%20IL%20101
@@ -358,9 +336,6 @@ socks5://us-dal-wg-socks5-003.relays.mullvad.net:1080/#USA%20Dallas%2C%20TX%2000
 socks5://us-dal-wg-socks5-401.relays.mullvad.net:1080/#USA%20Dallas%2C%20TX%20401
 socks5://us-dal-wg-socks5-402.relays.mullvad.net:1080/#USA%20Dallas%2C%20TX%20402
 socks5://us-dal-wg-socks5-403.relays.mullvad.net:1080/#USA%20Dallas%2C%20TX%20403
-socks5://us-dal-wg-socks5-601.relays.mullvad.net:1080/#USA%20Dallas%2C%20TX%20601
-socks5://us-dal-wg-socks5-603.relays.mullvad.net:1080/#USA%20Dallas%2C%20TX%20603
-socks5://us-dal-wg-socks5-604.relays.mullvad.net:1080/#USA%20Dallas%2C%20TX%20604
 socks5://us-dal-wg-socks5-701.relays.mullvad.net:1080/#USA%20Dallas%2C%20TX%20701
 socks5://us-dal-wg-socks5-702.relays.mullvad.net:1080/#USA%20Dallas%2C%20TX%20702
 socks5://us-dal-wg-socks5-703.relays.mullvad.net:1080/#USA%20Dallas%2C%20TX%20703
@@ -380,8 +355,6 @@ socks5://us-den-wg-socks5-205.relays.mullvad.net:1080/#USA%20Denver%2C%20CO%2020
 socks5://us-den-wg-socks5-206.relays.mullvad.net:1080/#USA%20Denver%2C%20CO%20206
 socks5://us-den-wg-socks5-207.relays.mullvad.net:1080/#USA%20Denver%2C%20CO%20207
 socks5://us-den-wg-socks5-208.relays.mullvad.net:1080/#USA%20Denver%2C%20CO%20208
-socks5://us-det-wg-socks5-001.relays.mullvad.net:1080/#USA%20Detroit%2C%20MI%20001
-socks5://us-det-wg-socks5-002.relays.mullvad.net:1080/#USA%20Detroit%2C%20MI%20002
 socks5://us-hou-wg-socks5-001.relays.mullvad.net:1080/#USA%20Houston%2C%20TX%20001
 socks5://us-hou-wg-socks5-002.relays.mullvad.net:1080/#USA%20Houston%2C%20TX%20002
 socks5://us-hou-wg-socks5-003.relays.mullvad.net:1080/#USA%20Houston%2C%20TX%20003
@@ -410,10 +383,6 @@ socks5://us-lax-wg-socks5-605.relays.mullvad.net:1080/#USA%20Los%20Angeles%2C%20
 socks5://us-lax-wg-socks5-606.relays.mullvad.net:1080/#USA%20Los%20Angeles%2C%20CA%20606
 socks5://us-lax-wg-socks5-607.relays.mullvad.net:1080/#USA%20Los%20Angeles%2C%20CA%20607
 socks5://us-lax-wg-socks5-608.relays.mullvad.net:1080/#USA%20Los%20Angeles%2C%20CA%20608
-socks5://us-lax-wg-socks5-701.relays.mullvad.net:1080/#USA%20Los%20Angeles%2C%20CA%20701
-socks5://us-lax-wg-socks5-702.relays.mullvad.net:1080/#USA%20Los%20Angeles%2C%20CA%20702
-socks5://us-lax-wg-socks5-703.relays.mullvad.net:1080/#USA%20Los%20Angeles%2C%20CA%20703
-socks5://us-lax-wg-socks5-704.relays.mullvad.net:1080/#USA%20Los%20Angeles%2C%20CA%20704
 socks5://us-mia-wg-socks5-001.relays.mullvad.net:1080/#USA%20Miami%2C%20FL%20001
 socks5://us-mia-wg-socks5-002.relays.mullvad.net:1080/#USA%20Miami%2C%20FL%20002
 socks5://us-mia-wg-socks5-003.relays.mullvad.net:1080/#USA%20Miami%2C%20FL%20003
@@ -468,9 +437,6 @@ socks5://us-phx-wg-socks5-208.relays.mullvad.net:1080/#USA%20Phoenix%2C%20AZ%202
 socks5://us-qas-wg-socks5-101.relays.mullvad.net:1080/#USA%20Ashburn%2C%20VA%20101
 socks5://us-qas-wg-socks5-102.relays.mullvad.net:1080/#USA%20Ashburn%2C%20VA%20102
 socks5://us-qas-wg-socks5-103.relays.mullvad.net:1080/#USA%20Ashburn%2C%20VA%20103
-socks5://us-qas-wg-socks5-201.relays.mullvad.net:1080/#USA%20Ashburn%2C%20VA%20201
-socks5://us-qas-wg-socks5-203.relays.mullvad.net:1080/#USA%20Ashburn%2C%20VA%20203
-socks5://us-qas-wg-socks5-204.relays.mullvad.net:1080/#USA%20Ashburn%2C%20VA%20204
 socks5://us-qas-wg-socks5-301.relays.mullvad.net:1080/#USA%20Ashburn%2C%20VA%20301
 socks5://us-qas-wg-socks5-302.relays.mullvad.net:1080/#USA%20Ashburn%2C%20VA%20302
 socks5://us-qas-wg-socks5-303.relays.mullvad.net:1080/#USA%20Ashburn%2C%20VA%20303
@@ -497,8 +463,6 @@ socks5://us-sea-wg-socks5-405.relays.mullvad.net:1080/#USA%20Seattle%2C%20WA%204
 socks5://us-sea-wg-socks5-406.relays.mullvad.net:1080/#USA%20Seattle%2C%20WA%20406
 socks5://us-sea-wg-socks5-407.relays.mullvad.net:1080/#USA%20Seattle%2C%20WA%20407
 socks5://us-sea-wg-socks5-408.relays.mullvad.net:1080/#USA%20Seattle%2C%20WA%20408
-socks5://us-sfo-wg-socks5-001.relays.mullvad.net:1080/#USA%20San%20Francisco%2C%20CA%20001
-socks5://us-sfo-wg-socks5-002.relays.mullvad.net:1080/#USA%20San%20Francisco%2C%20CA%20002
 socks5://us-sjc-wg-socks5-001.relays.mullvad.net:1080/#USA%20San%20Jose%2C%20CA%20001
 socks5://us-sjc-wg-socks5-002.relays.mullvad.net:1080/#USA%20San%20Jose%2C%20CA%20002
 socks5://us-sjc-wg-socks5-003.relays.mullvad.net:1080/#USA%20San%20Jose%2C%20CA%20003
@@ -522,8 +486,6 @@ socks5://us-slc-wg-socks5-307.relays.mullvad.net:1080/#USA%20Salt%20Lake%20City%
 socks5://us-slc-wg-socks5-308.relays.mullvad.net:1080/#USA%20Salt%20Lake%20City%2C%20UT%20308
 socks5://us-txc-wg-socks5-001.relays.mullvad.net:1080/#USA%20McAllen%2C%20TX%20001
 socks5://us-txc-wg-socks5-002.relays.mullvad.net:1080/#USA%20McAllen%2C%20TX%20002
-socks5://us-uyk-wg-socks5-201.relays.mullvad.net:1080/#USA%20Secaucus%2C%20NJ%20201
-socks5://us-uyk-wg-socks5-202.relays.mullvad.net:1080/#USA%20Secaucus%2C%20NJ%20202
 socks5://us-was-wg-socks5-001.relays.mullvad.net:1080/#USA%20Washington%20DC%20001
 socks5://us-was-wg-socks5-002.relays.mullvad.net:1080/#USA%20Washington%20DC%20002
 socks5://za-jnb-wg-socks5-001.relays.mullvad.net:1080/#South%20Africa%20Johannesburg%20001
