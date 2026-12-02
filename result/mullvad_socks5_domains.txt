@@ -161,6 +161,8 @@ gb-lon-wg-socks5-306.relays.mullvad.net
 gb-lon-wg-socks5-308.relays.mullvad.net
 gb-mnc-wg-socks5-001.relays.mullvad.net
 gb-mnc-wg-socks5-002.relays.mullvad.net
+gb-mnc-wg-socks5-003.relays.mullvad.net
+gb-mnc-wg-socks5-004.relays.mullvad.net
 gb-mnc-wg-socks5-202.relays.mullvad.net
 gr-ath-wg-socks5-101.relays.mullvad.net
 gr-ath-wg-socks5-102.relays.mullvad.net
@@ -195,6 +197,8 @@ jp-osa-wg-socks5-101.relays.mullvad.net
 jp-osa-wg-socks5-102.relays.mullvad.net
 jp-osa-wg-socks5-103.relays.mullvad.net
 jp-tyo-wg-socks5-001.relays.mullvad.net
+jp-tyo-wg-socks5-101.relays.mullvad.net
+jp-tyo-wg-socks5-102.relays.mullvad.net
 jp-tyo-wg-socks5-201.relays.mullvad.net
 jp-tyo-wg-socks5-202.relays.mullvad.net
 jp-tyo-wg-socks5-203.relays.mullvad.net
@@ -256,7 +260,6 @@ se-got-wg-socks5-101.relays.mullvad.net
 se-mma-wg-socks5-001.relays.mullvad.net
 se-mma-wg-socks5-002.relays.mullvad.net
 se-mma-wg-socks5-004.relays.mullvad.net
-se-mma-wg-socks5-005.relays.mullvad.net
 se-mma-wg-socks5-011.relays.mullvad.net
 se-mma-wg-socks5-012.relays.mullvad.net
 se-mma-wg-socks5-102.relays.mullvad.net
