@@ -426,6 +426,9 @@ us-nyc-wg-socks5-805.relays.mullvad.net
 us-nyc-wg-socks5-806.relays.mullvad.net
 us-nyc-wg-socks5-807.relays.mullvad.net
 us-nyc-wg-socks5-808.relays.mullvad.net
+us-pdx-wg-socks5-001.relays.mullvad.net
+us-pdx-wg-socks5-002.relays.mullvad.net
+us-pdx-wg-socks5-003.relays.mullvad.net
 us-phx-wg-socks5-201.relays.mullvad.net
 us-phx-wg-socks5-202.relays.mullvad.net
 us-phx-wg-socks5-203.relays.mullvad.net
