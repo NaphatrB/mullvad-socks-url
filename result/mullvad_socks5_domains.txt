@@ -134,6 +134,9 @@ fi-hel-wg-socks5-101.relays.mullvad.net
 fi-hel-wg-socks5-102.relays.mullvad.net
 fi-hel-wg-socks5-103.relays.mullvad.net
 fi-hel-wg-socks5-104.relays.mullvad.net
+fi-hel-wg-socks5-201.relays.mullvad.net
+fi-hel-wg-socks5-202.relays.mullvad.net
+fi-hel-wg-socks5-203.relays.mullvad.net
 fr-mrs-wg-socks5-001.relays.mullvad.net
 fr-mrs-wg-socks5-002.relays.mullvad.net
 fr-par-wg-socks5-001.relays.mullvad.net
@@ -330,6 +333,8 @@ us-chi-wg-socks5-313.relays.mullvad.net
 us-chi-wg-socks5-314.relays.mullvad.net
 us-chi-wg-socks5-315.relays.mullvad.net
 us-chi-wg-socks5-316.relays.mullvad.net
+us-dal-wg-socks5-001.relays.mullvad.net
+us-dal-wg-socks5-003.relays.mullvad.net
 us-dal-wg-socks5-401.relays.mullvad.net
 us-dal-wg-socks5-402.relays.mullvad.net
 us-dal-wg-socks5-403.relays.mullvad.net
