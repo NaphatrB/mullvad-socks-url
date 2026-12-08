@@ -137,8 +137,8 @@ socks5://10.124.2.56:1080/#Finland%20Helsinki%20104
 socks5://10.124.0.155:1080/#Finland%20Helsinki%20201
 socks5://10.124.0.194:1080/#Finland%20Helsinki%20202
 socks5://10.124.0.210:1080/#Finland%20Helsinki%20203
+socks5://10.124.1.63:1080/#France%20Bordeaux%20001
 socks5://10.124.0.45:1080/#France%20Marseille%20001
-socks5://10.124.1.183:1080/#France%20Marseille%20002
 socks5://10.124.0.116:1080/#France%20Paris%20001
 socks5://10.124.0.117:1080/#France%20Paris%20002
 socks5://10.124.0.118:1080/#France%20Paris%20003
@@ -241,6 +241,9 @@ socks5://10.124.1.81:1080/#Peru%20Lima%20001
 socks5://10.124.1.82:1080/#Peru%20Lima%20002
 socks5://10.124.0.145:1080/#Philippines%20Manila%20001
 socks5://10.124.0.146:1080/#Philippines%20Manila%20002
+socks5://10.124.1.30:1080/#Poland%20Warsaw%20001
+socks5://10.124.1.31:1080/#Poland%20Warsaw%20002
+socks5://10.124.1.32:1080/#Poland%20Warsaw%20003
 socks5://10.124.1.219:1080/#Poland%20Warsaw%20101
 socks5://10.124.1.220:1080/#Poland%20Warsaw%20102
 socks5://10.124.1.221:1080/#Poland%20Warsaw%20103
@@ -428,6 +431,9 @@ socks5://10.124.0.242:1080/#USA%20New%20York%2C%20NY%20805
 socks5://10.124.1.29:1080/#USA%20New%20York%2C%20NY%20806
 socks5://10.124.1.165:1080/#USA%20New%20York%2C%20NY%20807
 socks5://10.124.1.166:1080/#USA%20New%20York%2C%20NY%20808
+socks5://10.124.0.27:1080/#USA%20Oklahoma%20City%2C%20OK%20001
+socks5://10.124.0.43:1080/#USA%20Oklahoma%20City%2C%20OK%20002
+socks5://10.124.0.44:1080/#USA%20Oklahoma%20City%2C%20OK%20003
 socks5://10.124.0.1:1080/#USA%20Portland%2C%20OR%20001
 socks5://10.124.0.230:1080/#USA%20Portland%2C%20OR%20002
 socks5://10.124.0.238:1080/#USA%20Portland%2C%20OR%20003

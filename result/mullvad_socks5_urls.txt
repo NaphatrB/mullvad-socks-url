@@ -137,8 +137,8 @@ socks5://fi-hel-wg-socks5-104.relays.mullvad.net:1080/#Finland%20Helsinki%20104
 socks5://fi-hel-wg-socks5-201.relays.mullvad.net:1080/#Finland%20Helsinki%20201
 socks5://fi-hel-wg-socks5-202.relays.mullvad.net:1080/#Finland%20Helsinki%20202
 socks5://fi-hel-wg-socks5-203.relays.mullvad.net:1080/#Finland%20Helsinki%20203
+socks5://fr-bod-wg-socks5-001.relays.mullvad.net:1080/#France%20Bordeaux%20001
 socks5://fr-mrs-wg-socks5-001.relays.mullvad.net:1080/#France%20Marseille%20001
-socks5://fr-mrs-wg-socks5-002.relays.mullvad.net:1080/#France%20Marseille%20002
 socks5://fr-par-wg-socks5-001.relays.mullvad.net:1080/#France%20Paris%20001
 socks5://fr-par-wg-socks5-002.relays.mullvad.net:1080/#France%20Paris%20002
 socks5://fr-par-wg-socks5-003.relays.mullvad.net:1080/#France%20Paris%20003
@@ -241,6 +241,9 @@ socks5://pe-lim-wg-socks5-001.relays.mullvad.net:1080/#Peru%20Lima%20001
 socks5://pe-lim-wg-socks5-002.relays.mullvad.net:1080/#Peru%20Lima%20002
 socks5://ph-mnl-wg-socks5-001.relays.mullvad.net:1080/#Philippines%20Manila%20001
 socks5://ph-mnl-wg-socks5-002.relays.mullvad.net:1080/#Philippines%20Manila%20002
+socks5://pl-waw-wg-socks5-001.relays.mullvad.net:1080/#Poland%20Warsaw%20001
+socks5://pl-waw-wg-socks5-002.relays.mullvad.net:1080/#Poland%20Warsaw%20002
+socks5://pl-waw-wg-socks5-003.relays.mullvad.net:1080/#Poland%20Warsaw%20003
 socks5://pl-waw-wg-socks5-101.relays.mullvad.net:1080/#Poland%20Warsaw%20101
 socks5://pl-waw-wg-socks5-102.relays.mullvad.net:1080/#Poland%20Warsaw%20102
 socks5://pl-waw-wg-socks5-103.relays.mullvad.net:1080/#Poland%20Warsaw%20103
@@ -428,6 +431,9 @@ socks5://us-nyc-wg-socks5-805.relays.mullvad.net:1080/#USA%20New%20York%2C%20NY%
 socks5://us-nyc-wg-socks5-806.relays.mullvad.net:1080/#USA%20New%20York%2C%20NY%20806
 socks5://us-nyc-wg-socks5-807.relays.mullvad.net:1080/#USA%20New%20York%2C%20NY%20807
 socks5://us-nyc-wg-socks5-808.relays.mullvad.net:1080/#USA%20New%20York%2C%20NY%20808
+socks5://us-okc-wg-socks5-001.relays.mullvad.net:1080/#USA%20Oklahoma%20City%2C%20OK%20001
+socks5://us-okc-wg-socks5-002.relays.mullvad.net:1080/#USA%20Oklahoma%20City%2C%20OK%20002
+socks5://us-okc-wg-socks5-003.relays.mullvad.net:1080/#USA%20Oklahoma%20City%2C%20OK%20003
 socks5://us-pdx-wg-socks5-001.relays.mullvad.net:1080/#USA%20Portland%2C%20OR%20001
 socks5://us-pdx-wg-socks5-002.relays.mullvad.net:1080/#USA%20Portland%2C%20OR%20002
 socks5://us-pdx-wg-socks5-003.relays.mullvad.net:1080/#USA%20Portland%2C%20OR%20003
