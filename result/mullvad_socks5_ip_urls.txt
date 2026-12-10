@@ -151,6 +151,7 @@ socks5://10.124.0.224:1080/#France%20Paris%20102
 socks5://10.124.1.11:1080/#France%20Paris%20103
 socks5://10.124.1.78:1080/#France%20Paris%20301
 socks5://10.124.1.79:1080/#France%20Paris%20302
+socks5://10.124.0.247:1080/#UK%20Glasgow%20002
 socks5://10.124.0.59:1080/#UK%20London%20001
 socks5://10.124.0.60:1080/#UK%20London%20002
 socks5://10.124.1.16:1080/#UK%20London%20003
@@ -297,6 +298,8 @@ socks5://10.124.1.246:1080/#Singapore%20Singapore%20003
 socks5://10.124.1.51:1080/#Singapore%20Singapore%20101
 socks5://10.124.1.52:1080/#Singapore%20Singapore%20102
 socks5://10.124.1.54:1080/#Singapore%20Singapore%20103
+socks5://10.124.0.248:1080/#Slovenia%20Ljubljana%20001
+socks5://10.124.0.249:1080/#Slovenia%20Ljubljana%20002
 socks5://10.124.2.3:1080/#Slovakia%20Bratislava%20001
 socks5://10.124.2.4:1080/#Slovakia%20Bratislava%20002
 socks5://10.124.1.4:1080/#Thailand%20Bangkok%20001
