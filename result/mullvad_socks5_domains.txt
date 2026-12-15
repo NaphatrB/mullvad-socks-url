@@ -27,6 +27,10 @@ au-syd-wg-socks5-101.relays.mullvad.net
 au-syd-wg-socks5-102.relays.mullvad.net
 au-syd-wg-socks5-103.relays.mullvad.net
 au-syd-wg-socks5-104.relays.mullvad.net
+au-syd-wg-socks5-301.relays.mullvad.net
+au-syd-wg-socks5-302.relays.mullvad.net
+au-syd-wg-socks5-303.relays.mullvad.net
+au-syd-wg-socks5-304.relays.mullvad.net
 be-bru-wg-socks5-101.relays.mullvad.net
 be-bru-wg-socks5-102.relays.mullvad.net
 be-bru-wg-socks5-103.relays.mullvad.net
@@ -120,6 +124,7 @@ ee-tll-wg-socks5-101.relays.mullvad.net
 ee-tll-wg-socks5-102.relays.mullvad.net
 ee-tll-wg-socks5-103.relays.mullvad.net
 es-bcn-wg-socks5-001.relays.mullvad.net
+es-bcn-wg-socks5-002.relays.mullvad.net
 es-bcn-wg-socks5-101.relays.mullvad.net
 es-bcn-wg-socks5-102.relays.mullvad.net
 es-bcn-wg-socks5-103.relays.mullvad.net
@@ -230,6 +235,8 @@ nl-ams-wg-socks5-203.relays.mullvad.net
 nl-ams-wg-socks5-301.relays.mullvad.net
 nl-ams-wg-socks5-302.relays.mullvad.net
 nl-ams-wg-socks5-303.relays.mullvad.net
+nl-ams-wg-socks5-401.relays.mullvad.net
+nl-ams-wg-socks5-402.relays.mullvad.net
 no-osl-wg-socks5-001.relays.mullvad.net
 no-osl-wg-socks5-002.relays.mullvad.net
 no-osl-wg-socks5-003.relays.mullvad.net
@@ -369,6 +376,8 @@ us-den-wg-socks5-205.relays.mullvad.net
 us-den-wg-socks5-206.relays.mullvad.net
 us-den-wg-socks5-207.relays.mullvad.net
 us-den-wg-socks5-208.relays.mullvad.net
+us-det-wg-socks5-001.relays.mullvad.net
+us-det-wg-socks5-002.relays.mullvad.net
 us-hou-wg-socks5-001.relays.mullvad.net
 us-hou-wg-socks5-002.relays.mullvad.net
 us-hou-wg-socks5-003.relays.mullvad.net
@@ -483,6 +492,8 @@ us-sea-wg-socks5-405.relays.mullvad.net
 us-sea-wg-socks5-406.relays.mullvad.net
 us-sea-wg-socks5-407.relays.mullvad.net
 us-sea-wg-socks5-408.relays.mullvad.net
+us-sfo-wg-socks5-001.relays.mullvad.net
+us-sfo-wg-socks5-002.relays.mullvad.net
 us-sjc-wg-socks5-001.relays.mullvad.net
 us-sjc-wg-socks5-002.relays.mullvad.net
 us-sjc-wg-socks5-003.relays.mullvad.net
