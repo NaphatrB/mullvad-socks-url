@@ -41,6 +41,9 @@ socks5://br-for-wg-socks5-001.relays.mullvad.net:1080/#Brazil%20Fortaleza%20001
 socks5://br-for-wg-socks5-002.relays.mullvad.net:1080/#Brazil%20Fortaleza%20002
 socks5://br-sao-wg-socks5-201.relays.mullvad.net:1080/#Brazil%20Sao%20Paulo%20201
 socks5://br-sao-wg-socks5-202.relays.mullvad.net:1080/#Brazil%20Sao%20Paulo%20202
+socks5://br-sao-wg-socks5-301.relays.mullvad.net:1080/#Brazil%20Sao%20Paulo%20301
+socks5://br-sao-wg-socks5-302.relays.mullvad.net:1080/#Brazil%20Sao%20Paulo%20302
+socks5://br-sao-wg-socks5-304.relays.mullvad.net:1080/#Brazil%20Sao%20Paulo%20304
 socks5://ca-mtr-wg-socks5-001.relays.mullvad.net:1080/#Canada%20Montreal%20001
 socks5://ca-mtr-wg-socks5-002.relays.mullvad.net:1080/#Canada%20Montreal%20002
 socks5://ca-mtr-wg-socks5-003.relays.mullvad.net:1080/#Canada%20Montreal%20003
@@ -243,10 +246,6 @@ socks5://no-osl-wg-socks5-003.relays.mullvad.net:1080/#Norway%20Oslo%20003
 socks5://no-osl-wg-socks5-101.relays.mullvad.net:1080/#Norway%20Oslo%20101
 socks5://no-osl-wg-socks5-102.relays.mullvad.net:1080/#Norway%20Oslo%20102
 socks5://no-osl-wg-socks5-103.relays.mullvad.net:1080/#Norway%20Oslo%20103
-socks5://no-svg-wg-socks5-001.relays.mullvad.net:1080/#Norway%20Stavanger%20001
-socks5://no-svg-wg-socks5-002.relays.mullvad.net:1080/#Norway%20Stavanger%20002
-socks5://no-svg-wg-socks5-003.relays.mullvad.net:1080/#Norway%20Stavanger%20003
-socks5://no-svg-wg-socks5-004.relays.mullvad.net:1080/#Norway%20Stavanger%20004
 socks5://nz-akl-wg-socks5-301.relays.mullvad.net:1080/#New%20Zealand%20Auckland%20301
 socks5://nz-akl-wg-socks5-302.relays.mullvad.net:1080/#New%20Zealand%20Auckland%20302
 socks5://nz-akl-wg-socks5-303.relays.mullvad.net:1080/#New%20Zealand%20Auckland%20303
@@ -517,6 +516,8 @@ socks5://us-slc-wg-socks5-307.relays.mullvad.net:1080/#USA%20Salt%20Lake%20City%
 socks5://us-slc-wg-socks5-308.relays.mullvad.net:1080/#USA%20Salt%20Lake%20City%2C%20UT%20308
 socks5://us-txc-wg-socks5-001.relays.mullvad.net:1080/#USA%20McAllen%2C%20TX%20001
 socks5://us-txc-wg-socks5-002.relays.mullvad.net:1080/#USA%20McAllen%2C%20TX%20002
+socks5://us-uyk-wg-socks5-201.relays.mullvad.net:1080/#USA%20Secaucus%2C%20NJ%20201
+socks5://us-uyk-wg-socks5-202.relays.mullvad.net:1080/#USA%20Secaucus%2C%20NJ%20202
 socks5://us-was-wg-socks5-001.relays.mullvad.net:1080/#USA%20Washington%20DC%20001
 socks5://us-was-wg-socks5-002.relays.mullvad.net:1080/#USA%20Washington%20DC%20002
 socks5://za-jnb-wg-socks5-001.relays.mullvad.net:1080/#South%20Africa%20Johannesburg%20001

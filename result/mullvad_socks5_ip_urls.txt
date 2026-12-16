@@ -41,6 +41,9 @@ socks5://10.124.0.10:1080/#Brazil%20Fortaleza%20001
 socks5://10.124.0.12:1080/#Brazil%20Fortaleza%20002
 socks5://10.124.2.31:1080/#Brazil%20Sao%20Paulo%20201
 socks5://10.124.2.32:1080/#Brazil%20Sao%20Paulo%20202
+socks5://10.124.1.212:1080/#Brazil%20Sao%20Paulo%20301
+socks5://10.124.2.2:1080/#Brazil%20Sao%20Paulo%20302
+socks5://10.124.2.52:1080/#Brazil%20Sao%20Paulo%20304
 socks5://10.124.0.231:1080/#Canada%20Montreal%20001
 socks5://10.124.0.232:1080/#Canada%20Montreal%20002
 socks5://10.124.0.233:1080/#Canada%20Montreal%20003
@@ -243,10 +246,6 @@ socks5://10.124.0.109:1080/#Norway%20Oslo%20003
 socks5://10.124.0.67:1080/#Norway%20Oslo%20101
 socks5://10.124.0.103:1080/#Norway%20Oslo%20102
 socks5://10.124.0.104:1080/#Norway%20Oslo%20103
-socks5://10.124.2.38:1080/#Norway%20Stavanger%20001
-socks5://10.124.2.39:1080/#Norway%20Stavanger%20002
-socks5://10.124.2.40:1080/#Norway%20Stavanger%20003
-socks5://10.124.2.41:1080/#Norway%20Stavanger%20004
 socks5://10.124.0.218:1080/#New%20Zealand%20Auckland%20301
 socks5://10.124.0.219:1080/#New%20Zealand%20Auckland%20302
 socks5://10.124.0.5:1080/#New%20Zealand%20Auckland%20303
@@ -517,6 +516,8 @@ socks5://10.124.1.144:1080/#USA%20Salt%20Lake%20City%2C%20UT%20307
 socks5://10.124.1.145:1080/#USA%20Salt%20Lake%20City%2C%20UT%20308
 socks5://10.124.0.250:1080/#USA%20McAllen%2C%20TX%20001
 socks5://10.124.0.251:1080/#USA%20McAllen%2C%20TX%20002
+socks5://10.124.0.29:1080/#USA%20Secaucus%2C%20NJ%20201
+socks5://10.124.0.169:1080/#USA%20Secaucus%2C%20NJ%20202
 socks5://10.124.1.108:1080/#USA%20Washington%20DC%20001
 socks5://10.124.1.109:1080/#USA%20Washington%20DC%20002
 socks5://10.124.2.59:1080/#South%20Africa%20Johannesburg%20001
