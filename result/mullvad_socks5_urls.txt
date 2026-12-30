@@ -435,11 +435,6 @@ socks5://us-nyc-wg-socks5-003.relays.mullvad.net:1080/#USA%20New%20York%2C%20NY%
 socks5://us-nyc-wg-socks5-301.relays.mullvad.net:1080/#USA%20New%20York%2C%20NY%20301
 socks5://us-nyc-wg-socks5-302.relays.mullvad.net:1080/#USA%20New%20York%2C%20NY%20302
 socks5://us-nyc-wg-socks5-303.relays.mullvad.net:1080/#USA%20New%20York%2C%20NY%20303
-socks5://us-nyc-wg-socks5-501.relays.mullvad.net:1080/#USA%20New%20York%2C%20NY%20501
-socks5://us-nyc-wg-socks5-502.relays.mullvad.net:1080/#USA%20New%20York%2C%20NY%20502
-socks5://us-nyc-wg-socks5-504.relays.mullvad.net:1080/#USA%20New%20York%2C%20NY%20504
-socks5://us-nyc-wg-socks5-505.relays.mullvad.net:1080/#USA%20New%20York%2C%20NY%20505
-socks5://us-nyc-wg-socks5-506.relays.mullvad.net:1080/#USA%20New%20York%2C%20NY%20506
 socks5://us-nyc-wg-socks5-602.relays.mullvad.net:1080/#USA%20New%20York%2C%20NY%20602
 socks5://us-nyc-wg-socks5-603.relays.mullvad.net:1080/#USA%20New%20York%2C%20NY%20603
 socks5://us-nyc-wg-socks5-604.relays.mullvad.net:1080/#USA%20New%20York%2C%20NY%20604
